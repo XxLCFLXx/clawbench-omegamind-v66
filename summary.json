@@ -1,0 +1,9 @@
+{
+  "results_dir": "/home/admin/claw-bench/results_20260428_011343",
+  "files": [
+    "cal-001.json",
+    "file-001.json",
+    "manifest.sha256",
+    "summary.json"
+  ]
+}
